@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok HandCam Scroll",
+  "version": "2.3",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tiktok.com/*",
+        "https://tiktok.com/*"
+      ],
+      "js": [
+        "wasm/vision_wasm_internal.js",
+        "vision_bundle.js",
+        "content.js"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["hand_landmarker.task", "wasm/*"],
+      "matches": [
+        "https://www.tiktok.com/*",
+        "https://tiktok.com/*"
+      ]
+    }
+  ]
+}
