@@ -27,5 +27,4 @@ Chrome-расширение (Manifest V3) для управления ленто
 ## Автор
 HiIMHipor - [https://github.com/HiIMHipor](https://github.com/HiIMHipor)
 
-:3# tt-hand-scroll
-# tt-hand-scroll
+:3
