@@ -20,3 +20,4 @@ Chrome-расширение (Manifest V3) для управления ленто
 По сути не трудно.
 
 :3# tt-hand-scroll
+# tt-hand-scroll
