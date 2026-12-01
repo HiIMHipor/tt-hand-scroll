@@ -18,6 +18,14 @@ Chrome-расширение (Manifest V3) для управления ленто
 
 ## Как скачат?
 По сути не трудно.
+1. Склонируйте репозиторий:
+   " git clone https://github.com/HiIMHipor/tt-hand-scroll.git "
+2. Откройте в браузере " chrome://extensions/ " и включите **Режим разработчика** (Developer mode).
+3. Жмай на **Загрузить распакованное расширение** (Load unpacked) и выберите папку tt-hand-scroll (Мы её первым шагом ещё склонировали).
+4. Откройте TikTok, разрешите доступ к камере (логично, оно же должно выши ручки видеть для работы).
+
+## Автор
+HiIMHipor - [https://github.com/HiIMHipor](https://github.com/HiIMHipor)
 
 :3# tt-hand-scroll
 # tt-hand-scroll
